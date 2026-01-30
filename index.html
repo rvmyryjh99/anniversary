@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 1st Anniversary</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f8f0f2;
+            padding: 20px;
+            font-family: 'Georgia', serif;
+        }
+        
+        .card {
+            width: 100%;
+            max-width: 700px;
+            height: 500px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+        
+        /* REPLACE THIS BACKGROUND URL WITH YOUR IMAGE */
+        .card-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1519378058457-4c29a0a2efac');
+            background-size: cover;
+            background-position: center;
+            filter: brightness(0.85);
+        }
+        
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+        }
+        
+        .card-content {
+            position: relative;
+            z-index: 2;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            color: white;
+            text-align: center;
+        }
+        
+        .hotel-name {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 1px;
+        }
+        
+        .anniversary-title {
+            font-size: 2.8rem;
+            margin: 20px 0;
+            font-family: 'Brush Script MT', cursive;
+            color: #ffeb3b;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        
+        .message-box {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 10px 0;
+            border-left: 4px solid #ffeb3b;
+        }
+        
+        .message {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .highlight {
+            color: #ffcc80;
+            font-style: italic;
+        }
+        
+        .blessing {
+            font-size: 1.4rem;
+            font-style: italic;
+            margin-top: 20px;
+            line-height: 1.5;
+            color: #fff9c4;
+        }
+        
+        .footer {
+            margin-top: 25px;
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            width: 100%;
+            max-width: 600px;
+        }
+        
+        @media (max-width: 768px) {
+            .card {
+                height: 550px;
+            }
+            
+            .card-content {
+                padding: 25px;
+            }
+            
+            .hotel-name {
+                font-size: 1.8rem;
+            }
+            
+            .anniversary-title {
+                font-size: 2.3rem;
+            }
+            
+            .message {
+                font-size: 1.1rem;
+            }
+            
+            .message-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- BACKGROUND IMAGE - REPLACE THE URL BELOW -->
+        <div class="card-background"></div>
+        <div class="overlay"></div>
+        
+        <div class="card-content">
+            <h1 class="hotel-name">Arch Apartments & Hotel</h1>
+            
+            <h2 class="anniversary-title">Happy 1st Anniversary</h2>
+            
+            <div class="message-box">
+                <p class="message">
+                    Arch Apartments and Hotel would like to wish you a happy 1st anniversary.
+                </p>
+                <p class="message">
+                    On this special day a year ago, you gave us the opportunity to host your <span class="highlight">colourful ceremony</span>.
+                </p>
+                
+                <p class="blessing">
+                    May God continue to bless your marriage and grant you many many years filled with love and laughter!
+                </p>
+            </div>
+            
+            <div class="footer">
+                With warmest regards,<br>The Arch Apartments & Hotel Team
+            </div>
+        </div>
+    </div>
+</body>
+</html>
